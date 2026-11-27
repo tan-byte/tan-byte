@@ -2,14 +2,14 @@
        / \       / \      tan-byte@github
       / . \_____/ . \     ------------------------------------------
      / /  _     _  \ \    Role:      CS & Engineering Student | Developer
-    | |  (o)   (o)  | |   Status:    probably finding bugs somewhere...
-     \ \    v v    / /    Languages: Java, Python, JavaScript, TypeScript, Dart
+    | |  (o)   (o)  | |   Status:    OFF
+     \ \    v v    / /    Languages: Java, Python, JavaScript, TypeScript
    .--' '-._____.-' '--.  Stack:     Spring Boot, React, Tailwind, Firebase, Docker
   /  /  .-'     '-.  \  \ Host:      127.0.0.1
-  '-'  /  .-"""-.  \  '-' Interests: Open Source, Competitive Programming, Trekking
+  '-'  /  .-"""-.  \  '-' Interests: Open Source, DSA & Competitive Programming, DevOps
       |  |  ===  |  |     Editor:    VS Code & IntelliJ IDEA
        \  \ === /  /      OS:        Windows / Linux
-       /|_/'---'\_|\      Mode:      Static Profile (No Live Metrics)
+       /|_/'---'\_|\      Mode:      Locked In!
       (__/       \__)     Vibe:      Compiling Fire & Code
 ```
 ---
